@@ -2,29 +2,37 @@
 
 **Traduções feitas de fã para fã, em português brasileiro.**
 
-Acervo de patches de tradução para jogos clássicos. Tradução e revisão com inteligência artificial (Sol / ChatGPT), supervisão, sugestões e testes de Paulo Arkana.
+Acervo de patches de tradução para jogos clássicos, com tradução por IA e supervisão humana.
 
-## Nintendo DS
+## 🤝 Nossa equipe
 
-| Jogo | Versão | Situação |
+| Contribuidor(a) | Participação |
+| --- | --- |
+| ☀️ **Sol (ChatGPT)** — IA | Tradução, localização, revisão, correções e testes técnicos |
+| **[Paulo Arkana](https://github.com/pauloarkana)** | Supervisão, sugestões, testes, divulgação e manutenção do acervo |
+
+## 🎮 Nintendo DS
+
+| Jogo | Versão | Download / Situação |
 | --- | --- | --- |
-| Super Robot Taisen W | v1.0 PT-BR | Lançado — base inglesa de Kingcom |
-| Culdcept DS | v1.1.1 PT-BR | Lançado — patch cumulativo |
+| Super Robot Taisen W | v1.0 PT-BR | [Página do patch](https://github.com/pauloarkana/sol-traducoes/releases/tag/srw-w-ptbr-v1.0) |
+| Culdcept DS | v1.1.1 PT-BR | [Página do patch](https://github.com/pauloarkana/sol-traducoes/releases/tag/culdcept-ds-ptbr-v1.1.1) |
 | Super Robot Taisen K | Em desenvolvimento | Tradução inserida; revisão e testes da campanha em andamento |
 
 ## 📥 Downloads
 
-Os pacotes e suas instruções ficam na seção [Releases](https://github.com/pauloarkana/sol-traducoes/releases). Use a ROM-base compatível indicada no README de cada lançamento. **Não distribuímos ROMs.**
+- [Super Robot Taisen W — ZIP do patch](https://github.com/pauloarkana/sol-traducoes/releases/download/srw-w-ptbr-v1.0/SRW-W-PTBR-Sol-v1.0-Base-EN-Kingcom.zip)
+- [Culdcept DS — ZIP do patch único](https://github.com/pauloarkana/sol-traducoes/releases/download/culdcept-ds-ptbr-v1.1.1/Culdcept-DS-PTBR-Sol-v1.1.1-Patch-Unico.zip)
+
+Veja todos os lançamentos em [Releases](https://github.com/pauloarkana/sol-traducoes/releases). Use a ROM-base compatível indicada no LEIA-ME de cada ZIP. **Não distribuímos ROMs.**
 
 ## 🐞 Relatar problemas
 
 Abra uma [issue](https://github.com/pauloarkana/sol-traducoes/issues) com o jogo, versão, emulador, capítulo ou mapa e uma descrição do erro. Screenshots ajudam bastante. Evite compartilhar spoilers sem aviso e não envie ROMs.
 
-## Créditos
+## Créditos das traduções-base
 
-- Tradução e revisão: **Sol (ChatGPT)**, com uso de IA.
-- Supervisão, testes e sugestões: **Paulo Arkana**.
-- Créditos aos autores das traduções-base em inglês constam em cada lançamento.
+Os autores e equipes das traduções inglesas e brasileiras anteriores são creditados em cada lançamento.
 
 Projeto de fãs, sem fins lucrativos e sem vínculo oficial com as produtoras. Todos os direitos das obras originais pertencem aos respectivos titulares.
 
