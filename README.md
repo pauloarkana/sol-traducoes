@@ -92,9 +92,9 @@ Abra uma [issue](https://github.com/pauloarkana/sol-traducoes/issues) com o jogo
 
 ## 💛 Créditos das traduções-base
 
-- **Super Robot Taisen W:** Kingcom e colaboradores, responsáveis pela versão inglesa; agradecimento à equipe da tradução brasileira v2 preexistente, cujos créditos no jogo foram preservados.
-- **Culdcept DS:** theli e colaboradores da tradução inglesa, e RetchERez (English Addendum v1.3).
-- **Super Robot Taisen K:** Gyasuke e Wakabayashy Workshop, pela versão inglesa v0.9.3 utilizada no desenvolvimento.
+- **Super Robot Taisen W:** [Kingcom, Brunom1, Fei e equipe](https://www.romhacking.net/translations/6462/), responsáveis pela versão inglesa (programação e hacking, tradução, revisão, gráficos e testes); agradecimento à equipe da tradução brasileira v2 preexistente, cujos créditos no jogo foram preservados.
+- **Culdcept DS:** [theli e colaboradores da tradução inglesa](https://gbatemp.net/threads/culdcept-ds-open-translation.144206/), e RetchERez (English Addendum v1.3).
+- **Super Robot Taisen K:** [Gyasuke e Wakabayashy Workshop](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Translation---AI-Assisted), pela versão inglesa v0.9.3 utilizada no desenvolvimento.
 
 Nosso trabalho é uma localização brasileira assistida por IA, que depende do esforço dessas equipes. Agradecemos a todos que contribuíram com as traduções anteriores. Projeto de fãs sem vínculo oficial com as produtoras. Todos os direitos das obras originais pertencem aos respectivos titulares.
 
